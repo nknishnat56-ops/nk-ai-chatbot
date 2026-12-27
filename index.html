@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NK AI</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><img src="icon-192.png" alt=""><b>NK AI</b></div>
+  <button id="new" class="primary">+ New Chat</button>
+  <p class="muted">Chat History</p>
+  <nav id="history"></nav>
+  <button id="theme">Change theme</button>
+  <button id="auth">Login / Sign up</button>
+</aside>
+<div id="shade"></div>
+<main>
+  <header><button id="menu" aria-label="Open menu">☰</button><b>NK AI</b></header>
+  <section id="chat" aria-live="polite"></section>
+  <div class="bar">
+    <button id="mic" aria-label="Voice input">🎤</button>
+    <textarea id="input" rows="1" maxlength="4000" placeholder="Ask NK AI anything"></textarea>
+    <button id="send" class="primary">Send</button>
+  </div>
+</main>
+<dialog id="modal">
+  <h2 id="mtitle">Login</h2>
+  <input id="name" placeholder="Name" hidden>
+  <input type="email" placeholder="Email">
+  <input type="password" placeholder="Password">
+  <button id="submit" class="primary">Login</button>
+  <p id="note" class="muted">Demo screen: accounts are not active yet.</p>
+  <button id="swap">Create an account</button>
+  <button id="close">Close</button>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
