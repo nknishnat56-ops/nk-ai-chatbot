@@ -31,6 +31,7 @@ module.exports = async (req, res) => {
         headers: {
           "Content-Type": "application/json",
           "x-goog-api-key": key
+          
         },
         body: JSON.stringify({ contents })
       }
